@@ -1,6 +1,5 @@
-[[_TOC_]]
 # Domain class diagram
-![Domain_Analysis_Diagrams_-_Class_diagram__combined_](uploads/048c5dcc228964225438d70add783176/Domain_Analysis_Diagrams_-_Class_diagram__combined_.png)
+![Domain Class Diagram](https://github.com/JengsHub/TutorAllocationSystem/blob/master/images/Domain_Analysis_Diagrams_-_Class_diagram__combined_.png)
 
 ## Tutor Preference System (TPS)
 
@@ -97,6 +96,3 @@
  The lecturers ranking of suitability for the TA&#39;s interested in their unit. The suitability is usually a number between 5 and 0. Highly suitable being 5 and 0 being unsuitable.
 - Constraint:
  Any rule of employment that restricts how many, or which activities a person can take, such as &quot;Consequent activities limitation (more than 4 hours)&quot;
-
-# References
-For full domain analysis, you can refer to this document: [Domain_Analysis_Report.docx](uploads/51e1ebaa5661a2821d500bc80e1dd6ca/Domain_Analysis_Report.docx)
