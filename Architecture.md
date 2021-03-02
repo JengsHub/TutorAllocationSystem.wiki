@@ -10,10 +10,10 @@ The application is a three-tier web app with a front end React that communicates
 * Passport.js for Google OAuth and authentication
 
 ## Package diagram
-![image](uploads/c6e63c9b492010bce2a17c96415a6f40/image.png)
+![image](https://github.com/JengsHub/TutorAllocationSystem/blob/master/images/packageDiagram.png)
 
 ## Database schema
-![activity](uploads/b72ca9db2cb340057921aa900f58fecd/activity.png)
+![activity](https://github.com/JengsHub/TutorAllocationSystem/blob/master/images/DatabaseSchema.png)
 
 # Frontend
 ## Tech stack
@@ -21,4 +21,4 @@ The application is a three-tier web app with a front end React that communicates
 * Material-UI
 
 ## Package diagram
-![image](uploads/2c7710432572d9c746d964fa61f172c4/image.png)
+![image](https://github.com/JengsHub/TutorAllocationSystem/blob/master/images/frontendPD.png)
